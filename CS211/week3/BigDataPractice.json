@@ -1,0 +1,158 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "generated": 1753381440000,
+    "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
+    "title": "USGS All Earthquakes, Past Hour",
+    "status": 200,
+    "api": "1.14.1",
+    "count": 4
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 2.9,
+        "place": "16 km S of Elmendorf Air Force Base, Alaska",
+        "time": 1753380787187,
+        "updated": 1753381341845,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ak0259fbyr2e",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ak0259fbyr2e.geojson",
+        "felt": 13,
+        "cdi": 3.1,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 133,
+        "net": "ak",
+        "code": "0259fbyr2e",
+        "ids": ",ak0259fbyr2e,",
+        "sources": ",ak,",
+        "types": ",dyfi,origin,phase-data,",
+        "nst": null,
+        "dmin": null,
+        "rms": 0.79,
+        "gap": null,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 2.9 - 16 km S of Elmendorf Air Force Base, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-149.6758, 61.113, 13.2]
+      },
+      "id": "ak0259fbyr2e"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.82,
+        "place": "14 km NE of Coachella, CA",
+        "time": 1753380362040,
+        "updated": 1753380573140,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41031263",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ci41031263.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 10,
+        "net": "ci",
+        "code": "41031263",
+        "ids": ",ci41031263,",
+        "sources": ",ci,",
+        "types": ",nearby-cities,origin,phase-data,scitech-link,",
+        "nst": 22,
+        "dmin": 0.1187,
+        "rms": 0.15,
+        "gap": 85,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 0.8 - 14 km NE of Coachella, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-116.0808333, 33.7776667, 2.31]
+      },
+      "id": "ci41031263"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 1.2,
+        "place": "24 km N of Petersville, Alaska",
+        "time": 1753379626464,
+        "updated": 1753379773103,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ak0259fblz1u",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/ak0259fblz1u.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 22,
+        "net": "ak",
+        "code": "0259fblz1u",
+        "ids": ",ak0259fblz1u,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,",
+        "nst": null,
+        "dmin": null,
+        "rms": 0.38,
+        "gap": null,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 1.2 - 24 km N of Petersville, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-150.765, 62.7144, 78]
+      },
+      "id": "ak0259fblz1u"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 0.72,
+        "place": "5 km WNW of Cobb, CA",
+        "time": 1753377986650,
+        "updated": 1753378082765,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75214507",
+        "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75214507.geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 8,
+        "net": "nc",
+        "code": "75214507",
+        "ids": ",nc75214507,",
+        "sources": ",nc,",
+        "types": ",nearby-cities,origin,phase-data,",
+        "nst": 14,
+        "dmin": 0.006343,
+        "rms": 0.01,
+        "gap": 73,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 0.7 - 5 km WNW of Cobb, CA"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-122.781997680664, 38.8380012512207, 1.75]
+      },
+      "id": "nc75214507"
+    }
+  ],
+  "bbox": [-150.765, 33.7776667, 1.75, -116.0808333, 62.7144, 78]
+}
